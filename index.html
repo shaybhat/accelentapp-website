@@ -138,7 +138,7 @@
         "name": "Can Accelent read a paper vendor bill automatically?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes — take a photo of a paper bill and Accelent reads the line items, HSN/SAC codes and GST automatically, entirely offline (no cloud AI, nothing leaves your computer). You review the extracted data side-by-side with the original photo, with a reconciliation check confirming the totals match, before it's saved as a purchase entry. Multi-page bills can be scanned page by page and merged into one purchase."
+          "text": "Yes — take a photo of a paper bill and Accelent reads the line items, HSN/SAC codes and GST automatically, entirely offline (no cloud AI, nothing leaves your computer). You review the extracted data side-by-side with the original photo, with a reconciliation check confirming the totals match, before it's saved as a purchase entry. Multi-page bills can be scanned page by page and merged into one purchase. It also fills in the supplier's GSTIN, bill number, phone and address from the bill, so a new supplier is saved with them."
         }
       },
       {
@@ -146,7 +146,7 @@
         "name": "Can Accelent match my purchases against the GST portal's GSTR-2B statement?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes — import your GSTR-2B export from the GST portal and Accelent automatically matches it against your own purchase records, entirely offline. It flags ITC available in 2B that you haven't recorded as a purchase yet, amount mismatches, duplicate invoices, and vendors who haven't filed their invoices at all, with an exportable report you can act on or hand to your accountant."
+          "text": "Yes — import your GSTR-2B export from the GST portal and Accelent automatically matches it against your own purchase records, entirely offline. It flags ITC available in 2B that you haven't recorded as a purchase yet, amount mismatches, duplicate invoices, and vendors who haven't filed their invoices at all, with a CSV export you can hand to your accountant. Each bill is matched by the supplier's GSTIN and their own bill number, and Scan Vendor Bills fills in both from the paper bill."
         }
       },
       {
@@ -521,6 +521,7 @@
       <h3>Scan Vendor Bills <span style="font-size:11px;font-weight:700;color:#fff;background:var(--green,#16a34a);padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px;">NEW</span></h3>
       <ul>
         <li>Photograph a paper bill — line items, HSN/SAC codes and GST% are read automatically</li>
+        <li>Type a new supplier's name and scan: their GSTIN, bill number, phone and address are filled in from the bill and saved with them</li>
         <li>Runs entirely on your own PC — no cloud AI, no internet needed, the bill photo and its data never leave your computer</li>
         <li>Unlimited scans on paid plans — no scan credits, no monthly quota, no third-party add-on to buy</li>
         <li>Side-by-side review screen: original photo next to the extracted data, with a reconciliation check confirming the totals match before you save</li>
@@ -571,10 +572,11 @@
       <h3>GSTR-2B Reconciliation <span style="font-size:11px;font-weight:700;color:#fff;background:var(--green,#16a34a);padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px;">NEW</span></h3>
       <ul>
         <li>Import your GSTR-2B statement from the GST portal — matched against your own purchase records automatically</li>
+        <li>Each bill is matched by the supplier's GSTIN and their own bill number — Scan Vendor Bills fills in both from the paper bill</li>
         <li>Flags ITC sitting in 2B that was never entered as a purchase — money you could be claiming but aren't</li>
         <li>Catches amount mismatches, duplicate invoices, and vendors who haven't filed yet</li>
         <li>Runs entirely offline against your own data — nothing about your purchase ledger is uploaded anywhere</li>
-        <li>Exportable reconciliation report, ready to act on or share with your accountant</li>
+        <li>Export the result as a CSV file for your accountant</li>
       </ul>
     </div>
     <div class="feat-block" id="multi-country-tax">
@@ -1068,11 +1070,11 @@
     </details>
     <details>
       <summary>Can Accelent read a paper vendor bill automatically? <span style="font-size:10px;font-weight:700;color:#fff;background:var(--green);padding:2px 7px;border-radius:999px;vertical-align:middle;">NEW</span></summary>
-      <div class="faq-body">Yes — take a photo of a paper bill and Accelent reads the line items, HSN/SAC codes and GST automatically. This runs entirely offline on your own computer using local OCR technology — no cloud AI, no internet connection needed, and the bill photo and its data never leave your PC. Before anything is saved, you get a review screen showing the original photo next to the extracted data, with a reconciliation check confirming the vendor, GST and total match exactly. If the bill runs across more than one page, scan each page in turn and merge them straight into a single purchase entry — no manual merging afterward.</div>
+      <div class="faq-body">Yes — take a photo of a paper bill and Accelent reads the line items, HSN/SAC codes and GST automatically. This runs entirely offline on your own computer using local OCR technology — no cloud AI, no internet connection needed, and the bill photo and its data never leave your PC. Before anything is saved, you get a review screen showing the original photo next to the extracted data, with a reconciliation check confirming the vendor, GST and total match exactly. If the bill runs across more than one page, scan each page in turn and merge them straight into a single purchase entry — no manual merging afterward. It also fills in the supplier's GSTIN, bill number, phone and address from the bill, so a new supplier is saved with them.</div>
     </details>
     <details>
       <summary>Can Accelent match my purchases against the GST portal's GSTR-2B statement? <span style="font-size:10px;font-weight:700;color:#fff;background:var(--green);padding:2px 7px;border-radius:999px;vertical-align:middle;">NEW</span></summary>
-      <div class="faq-body">Yes — import your GSTR-2B export from the GST portal and Accelent automatically matches it against your own purchase records, entirely offline. It flags ITC available in 2B that you haven't recorded as a purchase yet (money you could be claiming but aren't), amount mismatches, duplicate invoices, and vendors who haven't filed their invoices at all — with an exportable report you can act on or hand to your accountant.</div>
+      <div class="faq-body">Yes — import your GSTR-2B export from the GST portal and Accelent automatically matches it against your own purchase records, entirely offline. It flags ITC available in 2B that you haven't recorded as a purchase yet (money you could be claiming but aren't), amount mismatches, duplicate invoices, and vendors who haven't filed their invoices at all — with a CSV export you can hand to your accountant. Each bill is matched by the supplier's GSTIN and their own bill number, and Scan Vendor Bills fills in both from the paper bill.</div>
     </details>
     <details>
       <summary>Can I lock a financial year once it's closed? <span style="font-size:10px;font-weight:700;color:#fff;background:var(--green);padding:2px 7px;border-radius:999px;vertical-align:middle;">NEW</span></summary>
