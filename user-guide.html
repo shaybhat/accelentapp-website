@@ -118,7 +118,7 @@
   <img src="logo.png" alt="Accelent" style="height:100px;width:auto;margin-bottom:16px;display:block;margin-left:auto;margin-right:auto;" />
   <h1>Accelent</h1>
   <div class="sub">Complete User Guide — Accounting &amp; Inventory Management</div>
-  <div class="ver">Version 2.4.21 &nbsp;·&nbsp; Desktop + Mobile &nbsp;·&nbsp; 2026</div>
+  <div class="ver">Version 2.4.22 &nbsp;·&nbsp; Desktop + Mobile &nbsp;·&nbsp; 2026</div>
   <div class="cover-badges">
     <span class="badge">🖥️ Windows Desktop</span>
     <span class="badge">📱 Android Mobile</span>
@@ -255,11 +255,11 @@
     <li>Windows 10 or Windows 11 (64-bit)</li>
     <li><strong>RAM:</strong> 8 GB recommended for the quickest bill scanning. 4 GB is the minimum — everything works, but bill scans take longer.</li>
     <li>About 1 GB of free disk space</li>
-    <li>The installer: <code>Accelent_Setup_v2.4.21.exe</code>, downloaded from <strong>accelentapp.com</strong></li>
+    <li>The installer: <code>Accelent_Setup_v2.4.22.exe</code>, downloaded from <strong>accelentapp.com</strong></li>
   </ul>
 
   <h3>Installing with the Installer (Recommended)</h3>
-  <div class="step"><div class="step-num">1</div><div class="step-body">Download <code>Accelent_Setup_v2.4.21.exe</code> from <strong>accelentapp.com</strong> → Download for Windows.</div></div>
+  <div class="step"><div class="step-num">1</div><div class="step-body">Download <code>Accelent_Setup_v2.4.22.exe</code> from <strong>accelentapp.com</strong> → Download for Windows.</div></div>
   <div class="step"><div class="step-num">2</div><div class="step-body">Double-click it. If Windows shows a SmartScreen warning, click <strong>"More info"</strong> then <strong>"Run anyway"</strong>.</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body">Follow the steps and click <strong>Install</strong>. The installer also sets up the Windows components that bill scanning needs.</div></div>
   <div class="step"><div class="step-num">4</div><div class="step-body">Open Accelent from the Start menu or the desktop shortcut.</div></div>
@@ -277,10 +277,10 @@
   <div class="tip">💡 Accelent installs as a normal program folder and works offline. It connects to the internet only to check your licence (and, if you turn it on, to store a share of your encrypted backup key). Your business data never leaves your PC. If a warning still worries you, write to <strong>support@accelentapp.com</strong>.</div>
 
   <h3>Portable Zip (Alternative)</h3>
-  <p>If you prefer not to install, download <code>Accelent_Desktop_v2.4.21.zip</code> instead and follow these steps:</p>
+  <p>If you prefer not to install, download <code>Accelent_Desktop_v2.4.22.zip</code> instead and follow these steps:</p>
 
   <h3>Installation Steps</h3>
-  <div class="step"><div class="step-num">1</div><div class="step-body">Right-click <code>Accelent_Desktop_v2.4.21.zip</code> → <strong>Extract All</strong>. Choose a permanent location such as <code>C:\Accelent</code> or <code>D:\Accelent</code>. <strong>Do not run from inside the zip.</strong></div></div>
+  <div class="step"><div class="step-num">1</div><div class="step-body">Right-click <code>Accelent_Desktop_v2.4.22.zip</code> → <strong>Extract All</strong>. Choose a permanent location such as <code>C:\Accelent</code> or <code>D:\Accelent</code>. <strong>Do not run from inside the zip.</strong></div></div>
   <div class="step"><div class="step-num">2</div><div class="step-body">Open the extracted <code>Accelent</code> folder. You will see <code>Accelent.exe</code>, <code>setup.bat</code>, and several support folders.</div></div>
   <div class="step"><div class="step-num">3</div><div class="step-body">Double-click <strong>Accelent.exe</strong>. Windows may show a SmartScreen warning — click <strong>"More info"</strong> then <strong>"Run anyway"</strong>. This happens because the app is not yet digitally signed.</div></div>
   <div class="step"><div class="step-num">4</div><div class="step-body">The app opens. On first launch, it creates your database file automatically at <span class="path">C:\Users\[YourName]\AppData\Roaming\BrandAccShay\</span></div></div>
@@ -1062,7 +1062,7 @@
   <h3>Purchase Returns</h3>
   <p>Go to <strong>Returns</strong> panel → <strong>Purchase Returns</strong> tab to record goods returned to a supplier. A debit note is created and stock is reduced. The return amount is also netted out of your Purchases figure in the Profit &amp; Loss, Trading Account, and Balance Sheet reports.</p>
 
-  <div class="tip">💡 Always enter the <strong>supplier's bill number</strong> when recording a purchase — it makes it easy to find specific purchases and is required for GST reconciliation.</div>
+  <div class="tip">💡 Always enter the supplier's own bill number in <strong>Supplier's Bill No.</strong> — GSTR-2B lists every purchase by it, so GSTR-2B reconciliation can only match a purchase that has it. <strong>📷 Scan Vendor Bill</strong> fills it in from the bill, together with the vendor's <strong>GSTIN</strong>, phone and address, wherever the bill prints them and the box is still empty — check them before saving. The printed purchase bill shows them too.</div>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════ CH 11 -->
@@ -1214,7 +1214,7 @@
   <ul>
     <li><strong>GSTR-1</strong> — Outward supplies (your sales) — filed by the 11th of the next month</li>
     <li><strong>GSTR-3B</strong> — Summary return of sales and purchases with tax payable — filed by the 20th</li>
-    <li><strong>GSTR-2B reconciliation</strong> — compares your purchase bills with your suppliers' GSTR-2B, so you claim only the input tax credit they have reported</li>
+    <li><strong>GSTR-2B reconciliation</strong> — import the GSTR-2B file (.xlsx) from the GST portal: each row is matched to your purchases by the supplier's GSTIN and their bill number. A row that matches shows <strong>✅ Matched</strong>; a bill in 2B that is not in your books shows <strong>❌ Missing in Books</strong>, and its input tax credit is added up as <strong>Unclaimed ITC</strong>, so you claim only the credit your suppliers have reported, and none of it is missed</li>
   </ul>
   <figure class="shot"><a href="manual_images/gst-dashboard.png" target="_blank"><img src="manual_images/gst-dashboard.png" alt="GST Management" loading="lazy"></a><figcaption>GST Management — this period's tax liability and input tax credit at the top, and tabs for the ledger, returns, GSTR-2B reconciliation, E-Way Bill and more.</figcaption></figure>
   <div class="tip">💡 <strong>🚚 E-Way Bill</strong>: Accelent does not generate e-way bills. Make the bill on the government portal, ewaybillgst.gov.in, then record its 12-digit number in this tab to keep it with the invoice.</div>
@@ -1594,7 +1594,7 @@
 </div>
 
 <footer>
-  Accelent v2.4.21 — Complete User Guide<br>
+  Accelent v2.4.22 — Complete User Guide<br>
   Desktop &amp; Mobile Accounting System &nbsp;·&nbsp; 2026<br><br>
   <em>For support, contact your software provider with a screenshot of any error message.</em>
 </footer>
